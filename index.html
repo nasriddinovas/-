@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Найди пару</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-wrapper">
+        <h1>Найди пару</h1>
+        <p class="subtitle">Открывай карточки и находи одинаковые пары</p>
+
+        <div class="stats">
+            <div class="stat-pill">Ходы: <span id="moves">0</span></div>
+            <div class="stat-pill">Пары: <span id="pairs">0</span> / 8</div>
+            <div class="stat-pill">Время: <span id="timer">00:00</span></div>
+        </div>
+
+        <div id="board" class="board"></div>
+
+        <div id="message" class="message">Нажми на любую карточку, чтобы начать</div>
+
+        <button id="restart-btn" class="btn">Начать заново</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
